@@ -1,10 +1,10 @@
 Summary:	Thumbnail generator for raw images
 Name:		raw-thumbnailer
 Version:	51.0.0
-Release:	2
+Release:	3
 License:	GPLv2+
 Group:		Graphics
-Url:		https://libopenraw.freedesktop.org/wiki/RawThumbnailer
+Url:		https://gitlab.gnome.org/World/gnome-raw-thumbnailer/
 Source0:	https://gitlab.gnome.org/World/gnome-raw-thumbnailer/-/archive/%{version}/gnome-raw-thumbnailer-%{version}.tar.bz2
 Source1:  vendor.tar.xz
 BuildRequires:  cargo
